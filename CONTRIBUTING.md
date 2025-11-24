@@ -1,0 +1,1 @@
+See README.md. Run scripts/download_and_preprocess.py then train scripts in src/.
